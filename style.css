@@ -1,0 +1,85 @@
+body {
+  background-color: rgb(216, 234, 176) ;
+}
+
+.rounded-image {
+  border-radius: 50%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.container {
+  display: flex;
+  justify-content: center;  /* horizontal center */
+  align-items: center;      /* vertical center */
+  height: 50vh;            /* full screen height */
+}
+
+h1 {
+  color:#001219;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: small ;
+  text-align: center;
+}
+
+body {
+  cursor: url("images/pumpkin.png") 16 16, auto;
+}
+.btn-blue {
+  background-color: #6B72E1;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 4px;
+  text-align: center;
+  font-family: "Montserrat", sans-serif;
+  display: flex;
+  justify-content: center; /* horizontal */
+  align-items: center;     /* vertical */
+}
+.btn-blue:hover {
+  background-color: black;
+  color: white;
+}
+
+ul, h2 {
+ color:#0f2b36;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 10px ;
+  text-align: center;
+  list-style: none;
+}
+
+.box1 {
+background: rgb(220, 224, 217);                         /* White background */
+padding: 30px;                             /* Internal space */
+border-radius: 10px;                        /* Small radius */
+box-shadow: 0 10px 30px rgba(0,0,0,.1);
+}
+
+.box2 {
+background: rgb(228, 236, 223);                         /* White background */
+padding: 30px;                             /* Internal space */
+border-radius: 10px;                        /* Small radius */
+box-shadow: 0 10px 30px rgba(0,0,0,.1);
+}
+
+.list-inline {
+  list-style: none;
+  padding-left: 0px;
+}
+
+.list-inline li {
+  display: inline;
+  padding: 10px;
+}
+.list-inline li {
+  font-size: 30px;
+  color: rgb(94, 46, 226);
+}
+.list-inline i:hover {
+  color: black;
+}
